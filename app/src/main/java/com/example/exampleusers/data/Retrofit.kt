@@ -5,7 +5,7 @@ import retrofit2.converter.gson.GsonConverterFactory
 
 object RetrofitInstance {
 
-    val baseURL : String = "https://cinthia.com/api/v3"
+    val baseURL : String = "https://harold.com/api/v3/"
 
     val MiRetrofit: Retrofit by lazy {
         Retrofit.Builder()
